@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Troy Taxi - Routes &amp; Prices</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="navbar">
+    <div class="container nav-content">
+        <a href="#" class="brand">
+            <img src="assets/logo.png" alt="Taxi logo" class="brand-logo" />
+            <span class="brand-name" id="taxiName"></span>
+        </a>
+        <div class="nav-actions">
+            <div class="lang-switch" role="group" aria-label="Language switcher">
+                <button type="button" class="lang-btn active" data-lang="en">EN</button>
+                <button type="button" class="lang-btn" data-lang="sq">AL</button>
+            </div>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container hero-grid">
+        <div class="hero-text">
+            <span class="pill" data-i18n="heroBadge"></span>
+            <h1 data-i18n="heroTitle"></h1>
+            <p class="hero-sub" data-i18n="heroSubtitle"></p>
+            <div class="hero-cta">
+                <a href="#routes" class="btn btn-primary" data-i18n="ctaRoutes"></a>
+                <button type="button" class="btn btn-whatsapp" id="heroWhatsappBtn">
+                    <span class="wa-icon">💬</span>
+                    <span data-i18n="ctaDirectWa"></span>
+                </button>
+            </div>
+            <div class="trust-row">
+                <div class="trust-item">
+                    <strong>4</strong>
+                    <span data-i18n="trustPassengers"></span>
+                </div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <strong>A/C</strong>
+                    <span data-i18n="trustComfort"></span>
+                </div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <strong>24/7</strong>
+                    <span data-i18n="trustAvailability"></span>
+                </div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <strong>100%</strong>
+                    <span data-i18n="trustElectric"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="gallery-main">
+                <img id="mainCarImg" src="assets/image1.jpg" alt="Vehicle view" />
+                <div class="car-tag">
+                    <span class="dot"></span>
+                    <span data-i18n="carModel"></span>
+                </div>
+            </div>
+            <div class="gallery-thumbs">
+                <button type="button" class="thumb active" data-img="assets/image1.jpg">
+                    <img src="assets/image1.jpg" alt="Exterior view" />
+                </button>
+                <button type="button" class="thumb" data-img="assets/image2.jpg">
+                    <img src="assets/image2.jpg" alt="Front angle" />
+                </button>
+                <button type="button" class="thumb" data-img="assets/image3.jpg">
+                    <img src="assets/image3.jpg" alt="Interior view" />
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="features">
+    <div class="container">
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🛡️</div>
+                <h3 data-i18n="feat1Title"></h3>
+                <p data-i18n="feat1Desc"></p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">✈️</div>
+                <h3 data-i18n="feat2Title"></h3>
+                <p data-i18n="feat2Desc"></p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🧳</div>
+                <h3 data-i18n="feat3Title"></h3>
+                <p data-i18n="feat3Desc"></p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="routes" class="routes-section">
+    <div class="container">
+        <div class="section-header">
+            <span class="pill" data-i18n="routesBadge"></span>
+            <h2 data-i18n="routesTitle"></h2>
+            <p data-i18n="routesSubtitle"></p>
+        </div>
+        <div class="routes-grid" id="routesGrid"></div>
+        <div class="custom-banner">
+            <div>
+                <h3 data-i18n="customTitle"></h3>
+                <p data-i18n="customDesc"></p>
+            </div>
+            <button type="button" class="btn btn-whatsapp" id="customRouteBtn">
+                <span class="wa-icon">💬</span>
+                <span data-i18n="customBtn"></span>
+            </button>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container footer-content">
+        <div>
+            <div class="brand footer-brand">
+                <span class="brand-name" id="footerTaxiName"></span>
+            </div>
+            <p class="footer-note" data-i18n="footerNote"></p>
+        </div>
+        <div class="footer-right">
+            <p id="displayPhone"></p>
+            <span class="footer-copy" data-i18n="footerCopy"></span>
+        </div>
+    </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
